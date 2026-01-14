@@ -1,0 +1,83 @@
+body {
+  background-color: black;
+  font-family: sans-serif;
+}
+.logo {
+  color: #ffc3cc;
+  font-weight: bold;
+  font-size: 20px;
+}
+nav ul {
+  color: #ffc3cc;
+  font-weight: bold;
+  list-style-type: none;
+  padding: 1rem;
+  margin: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  flex-flow: row wrap;
+  font-weight: 600;
+  text-decoration: none;
+}
+nav a {
+  color: #ffc3cc;
+  display: block;
+  font-size: 20px;
+  text-decoration: none;
+}
+header {
+  display: flex;
+  /*   this centers it top to bottom     */
+  align-items: center;
+  justify-content: space-between;
+  letter-spacing: 0.1em;
+  margin: 5rem;
+}
+@media (max-width: 992px) {
+  nav ul {
+    justify-content: center;
+  }
+  header {
+    display: flex;
+    flex-direction: column;
+    /*   this centers it top to bottom     */
+    align-items: center;
+    /*   this centers is left to right     */
+  }
+}
+#linkBtn {
+  background-color: #fed330;
+  padding: 2rem;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin: 3rem;
+  border-radius: 0.5rem;
+  max-width: 500px;
+}
+#linkBtn a {
+  text-decoration: none;
+  color: black;
+}
+#responsiveBtn {
+  background-color: #fed330;
+  font-size: 1.5rem;
+  padding: 2rem;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  max-width: 500px;
+  /*  first number is for the right, second for below, third blurs it  */
+  box-shadow: 0px 2px 5px gray;
+}
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* keeps them centered */
+  gap: 3rem; /* replaces margin hacks */
+  margin: 6rem;
+}
+img {
+  max-width: 500px;
+    display: block;
+  margin: auto;
+}
